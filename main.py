@@ -1,8 +1,12 @@
-"""Write one excuse, in the Wi-Fi's own voice, for dropping."""
+"""Write one excuse, in the Wi-Fi's own voice, for dropping.
+
+It did not fail; it audited the household load, found the
+neighbour streaming in 4K, and retired on the spot.
+"""
 
 LINE = (
     "I didn't drop you; I counted 47 devices, one microwave, and "
-    "your neighbour in 4K, then chose early retirement."
+    "your neighbour streaming in 4K, then chose early retirement."
 )
 
 
